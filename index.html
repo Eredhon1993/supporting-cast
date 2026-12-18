@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Supporting Cast — the daily film cast quiz</title>
+<meta name="description" content="Five films a day. Name an actor in each one. The deeper the cut, the bigger the score.">
+<meta property="og:title" content="Supporting Cast — the daily film cast quiz">
+<meta property="og:description" content="Five films a day. Name an actor in each. The more obscure your pick, the more points you score.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#b3122a">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23b3122a'/%3E%3Ctext x='32' y='45' font-size='34' text-anchor='middle' fill='%23ffc83d' font-family='Impact,sans-serif'%3ESC%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff7ef,#140607);--red:#b3122a;--deep:light-dark(#7a0b1d,#3a0610);--gold:#ffc83d;--ink:light-dark(#1d0b0e,#fbeee6);--mute:light-dark(#6e5257,#c9aeb2);--card:light-dark(#ffffff,#22090d);--line:light-dark(#ecd9d3,#3e1a20)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,.big{font-family:"Bebas Neue",Impact,sans-serif;font-weight:400;line-height:1.05;margin:0;letter-spacing:.5px}
+button{font:inherit;cursor:pointer;border:0;border-radius:12px;min-height:44px;padding:0 18px;font-weight:800}
+button:disabled{opacity:.5;cursor:default}
+button:focus-visible,input:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+a{color:inherit}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+header{background:var(--red);color:#fff;padding:18px 16px 26px}
+.hw{max-width:760px;margin:0 auto;display:flex;justify-content:space-between;align-items:flex-end;gap:12px;flex-wrap:wrap}
+header h1{font-size:clamp(40px,9vw,56px)}
+header p{margin:2px 0 0;opacity:.9;font-size:15px}
+.hr{display:flex;gap:8px;align-items:stretch}
+.score{background:var(--gold);color:#3a0610;border-radius:14px;padding:6px 14px;text-align:center}
+.score b{display:block;font-family:"Bebas Neue",sans-serif;font-size:34px;font-weight:400;line-height:1}
+.score span{font-size:12px;font-weight:600}
+.invite{background:transparent;color:#fff;border:2px solid rgba(255,255,255,.5);font-size:14px}
+
+main{max-width:760px;margin:-14px auto 40px;padding:0 16px}
+.ticket{background:var(--deep);color:#fff;border-radius:20px;padding:26px 22px;position:relative;box-shadow:0 10px 30px rgba(80,0,10,.25)}
+.ticket::before,.ticket::after{content:"";position:absolute;top:50%;width:26px;height:26px;border-radius:50%;background:var(--bg);transform:translateY(-50%)}
+.ticket::before{left:-13px}.ticket::after{right:-13px}
+.film{font-size:clamp(36px,9vw,60px);color:var(--gold)}
+.meta{opacity:.85;margin:6px 0 18px}
+.row{display:flex;gap:8px;flex-wrap:wrap}
+.inwrap{position:relative;flex:1 1 220px}
+#guess{width:100%;font:16px Inter,sans-serif;padding:12px 14px;border-radius:12px;border:2px solid transparent;min-height:48px;background:#fff;color:#1d0b0e}
+.go{background:var(--gold);color:#3a0610}
+.pass{background:transparent;color:#fff;border:2px solid rgba(255,255,255,.45)}
+#sugg{position:absolute;left:0;right:0;top:100%;margin:4px 0 0;padding:4px;list-style:none;background:#fff;color:#1d0b0e;border-radius:12px;box-shadow:0 8px 24px rgba(0,0,0,.3);z-index:5}
+#sugg:empty{display:none}
+#sugg li{padding:10px 12px;border-radius:8px;cursor:pointer}
+#sugg li:hover,#sugg li.on{background:#ffe9a8}
+.tiers{display:flex;gap:6px;flex-wrap:wrap;margin-top:16px;font-size:13px}
+.tiers span{background:rgba(255,255,255,.12);border-radius:20px;padding:4px 10px}
+
+#reveal{margin-top:20px}
+.verdict{border-radius:16px;padding:16px 18px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.verdict.hit{background:var(--gold);color:#3a0610}
+.verdict.miss{background:var(--card);border:2px solid var(--line)}
+.verdict .big{font-size:40px}
+.cast{list-style:none;padding:0;margin:14px 0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,220px),1fr));gap:6px}
+.cast li{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px 12px;display:flex;justify-content:space-between;gap:8px}
+.cast li b{color:var(--red)}
+.cast li.you{background:var(--gold);color:#3a0610;border-color:var(--gold)}
+.cast li.you b{color:#3a0610}
+.next{background:var(--red);color:#fff;flex:1}
+.alt{background:var(--deep);color:#fff;flex:1}
+.end h2{font-size:clamp(44px,12vw,80px);color:var(--red)}
+.recap{list-style:none;padding:0;margin:14px 0}
+.recap li{display:flex;justify-content:space-between;gap:10px;padding:10px 0;border-bottom:1px solid var(--line)}
+.bar{height:10px;border-radius:6px;background:var(--line);overflow:hidden;margin:10px 0 4px}
+.bar i{display:block;height:100%;background:var(--red)}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:10px;font-weight:600}
+footer{max-width:760px;margin:0 auto 40px;padding:0 16px;color:var(--mute);font-size:13px}
+footer img{height:14px;vertical-align:middle;margin-right:6px}
+</style>
+</head>
+<body>
+<header><div class="hw">
+<div><h1>Supporting Cast</h1><p>Five films a day. Name an actor in each. The deeper the cut, the bigger the score.</p></div>
+<div class="hr">
+<button class="invite" id="invite">Share with friends</button>
+<div class="score"><b id="total">0</b><span id="roundlbl">Loading…</span></div>
+</div>
+</div></header>
+
+<main>
+<section class="ticket" id="play">
+<div class="big film" id="film">Loading today's films…</div>
+<div class="meta" id="meta"></div>
+<form id="f" class="row" autocomplete="off">
+<div class="inwrap"><input id="guess" placeholder="Type an actor's name" aria-label="Actor name" disabled><ul id="sugg" role="listbox"></ul></div>
+<button class="go" type="submit" disabled>Lock in</button>
+<button class="pass" type="button" id="passBtn" disabled>Pass</button>
+</form>
+<div class="tiers"><span>Top billing ≈ 10</span><span>Deep in the cast ≈ 100</span><span>Wrong or pass 0</span></div>
+</section>
+<section id="reveal" aria-live="polite"></section>
+</main>
+
+<footer>
+<p>Points come from each actor's billing position and how famous they are overall, so a big star in a small part is worth less than an unknown in the same spot. Surnames count if they're unique in the cast, and small typos are forgiven.</p>
+<p><img src="tmdb.svg" alt="TMDB" onerror="this.remove()">Film and cast data from <a href="https://www.themoviedb.org/">TMDB</a>. This product uses the TMDB API but is not endorsed or certified by TMDB.</p>
+</footer>
+
+<script>
+{
+const ROUNDS=5,$=i=>document.getElementById(i);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const norm=s=>s.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/\bjr\b/g,"").replace(/[^a-z ]/g,"").replace(/\s+/g," ").trim();
+const lev=(a,b)=>{const m=a.length,n=b.length;let p=[...Array(n+1).keys()];for(let i=1;i<=m;i++){const c=[i];for(let j=1;j<=n;j++)c[j]=Math.min(p[j]+1,c[j-1]+1,p[j-1]+(a[i-1]==b[j-1]?0:1));p=c}return p[n]};
+const tol=l=>l>=10?2:l>=5?1:0;
+const SITE=location.origin+location.pathname.replace(/index\.html$/,"");
+const store={get:k=>{try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}},set:(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+
+function find(guess,cast){
+  const g=norm(guess);if(!g)return null;
+  let best=null,bd=99;
+  for(const a of cast){const d=lev(g,norm(a.n));if(d<=tol(g.length)&&d<bd){bd=d;best=a}}
+  if(best)return best;
+  if(!g.includes(" ")&&g.length>=4){
+    const hits=cast.filter(a=>lev(g,norm(a.n).split(" ").pop())<=(g.length>=6?1:0));
+    if(hits.length==1)return hits[0];
+  }
+  return null;
+}
+
+let Q,S,TODAY,POOL=[];
+const label=()=>(Q.date===TODAY.date?"Daily #"+Q.n:"Replay #"+Q.n)+" · ";
+
+async function load(file){
+  const r=await fetch(file,{cache:"no-store"});
+  if(!r.ok)throw new Error(r.status);
+  return r.json();
+}
+
+function begin(quiz){
+  Q=quiz;POOL=quiz.pool||[...new Set(quiz.films.flatMap(f=>f.cast.map(c=>c.n)))].sort();
+  S=store.get("sc-"+Q.date)||{r:0,total:0,log:[],done:false,answered:false};
+  S.done?renderEnd():renderRound();
+}
+const save=()=>store.set("sc-"+Q.date,S);
+
+function renderRound(){
+  const f=Q.films[S.r];
+  $("film").textContent=f.t;$("meta").textContent=[f.y,f.d&&"dir. "+f.d].filter(Boolean).join(" · ");
+  $("total").textContent=S.total;$("roundlbl").textContent=label()+"Round "+(S.r+1)+" of "+ROUNDS;
+  $("play").hidden=false;$("guess").value="";$("sugg").innerHTML="";
+  $("f").querySelectorAll("input,button").forEach(e=>e.disabled=S.answered);
+  if(S.answered)renderReveal();else $("reveal").innerHTML="";
+}
+
+function submit(guess,passed){
+  if(S.answered)return;
+  const f=Q.films[S.r],hit=passed?null:find(guess,f.cast);
+  const pts=hit?hit.p:0;S.total+=pts;
+  S.log.push({t:f.t,g:passed?"Passed":guess,n:hit?hit.n:null,p:pts});
+  S.answered=true;save();renderRound();
+}
+
+function renderReveal(){
+  const f=Q.films[S.r],L=S.log[S.log.length-1];
+  const v=L.n?`<div class="verdict hit"><div><b>${esc(L.n)}</b><br>${L.p>=85?"Deep cut. Lovely.":L.p>=55?"Nice, off the beaten track.":L.p>=30?"Solid pick.":"Safe, but everyone says that."}</div><div class="big">+${L.p}</div></div>`
+    :`<div class="verdict miss"><div><b>${L.g==="Passed"?"Passed":"“"+esc(L.g)+"” isn't in the cast list"}</b><br>No points this round.</div><div class="big">+0</div></div>`;
+  const cast=[...f.cast].sort((a,b)=>b.p-a.p).map(a=>`<li class="${a.n===L.n?"you":""}"><span>${esc(a.n)}</span><b>${a.p}</b></li>`).join("");
+  const last=S.r>=ROUNDS-1;
+  $("reveal").innerHTML=v+`<ul class="cast">${cast}</ul><div class="row"><button class="next" id="nextBtn">${last?"See final score":"Next film"}</button></div>`;
+  $("nextBtn").onclick=()=>{if(last){S.done=true;save();renderEnd()}else{S.r++;S.answered=false;save();renderRound();$("guess").focus()}};
+}
+
+const sq=p=>p>=85?"🟥":p>=55?"🟧":p>=30?"🟨":p>0?"⬜":"⬛";
+const resultText=()=>`Supporting Cast ${Q.date===TODAY.date?"#"+Q.n:"Replay #"+Q.n} — ${S.total}/${ROUNDS*100}\n${S.log.map(l=>sq(l.p)).join("")}\nCan you find deeper cuts?`;
+
+function renderEnd(){
+  let best=Math.max(store.get("sc-best")||0,S.total);store.set("sc-best",best);
+  const max=ROUNDS*100,pct=Math.round(S.total/max*100);
+  const title=S.total>=400?"Casting director":S.total>=250?"Film buff":S.total>=120?"Regular at the multiplex":"Trailer watcher";
+  const past=(TODAY.archive||[]).filter(d=>!(store.get("sc-"+d)||{}).done);
+  $("play").hidden=true;$("total").textContent=S.total;$("roundlbl").textContent=label()+"Final score";
+  $("reveal").innerHTML=`<div class="end"><h2>${S.total} / ${max}</h2><p><b>${title}</b> · personal best ${best}${Q.date===TODAY.date?" · new films at midnight UK time":""}</p>
+  <div class="bar"><i style="width:${pct}%"></i></div>
+  <ul class="recap">${S.log.map(l=>`<li><span><b>${esc(l.t)}</b><br>${esc(l.n||l.g)}</span><b>${sq(l.p)} ${l.p}</b></li>`).join("")}</ul>
+  <div class="row"><button class="next" id="shareRes">Share your score</button>${past.length?`<button class="alt" id="replay">Play a past day</button>`:""}${Q.date!==TODAY.date?`<button class="alt" id="back">Back to today</button>`:""}</div></div>`;
+  $("shareRes").onclick=()=>share(resultText());
+  if($("replay"))$("replay").onclick=async()=>{const d=past[Math.floor(Math.random()*past.length)];try{begin(await load("data/archive/"+d+".json"));scrollTo(0,0)}catch(e){toast("Couldn't load that day")}};
+  if($("back"))$("back").onclick=()=>{begin(TODAY);scrollTo(0,0)};
+}
+
+async function share(text){
+  if(navigator.share){try{await navigator.share({title:"Supporting Cast",text,url:SITE});return}catch(e){if(e.name==="AbortError")return}}
+  try{await navigator.clipboard.writeText(text+"\n"+SITE);toast("Copied, paste it to your friends")}catch(e){toast("Couldn't share from this browser")}
+}
+function toast(msg){const t=document.createElement("div");t.className="toast";t.textContent=msg;document.body.append(t);setTimeout(()=>t.remove(),2200)}
+$("invite").onclick=()=>share("Five films a day. Name an actor in each one, and the more obscure your pick, the more you score. Fancy it?");
+
+let sel=-1;
+function suggest(){
+  const q=norm($("guess").value),ul=$("sugg");sel=-1;
+  if(q.length<3){ul.innerHTML="";return}
+  ul.innerHTML=POOL.filter(n=>norm(n).includes(q)).slice(0,6).map(n=>`<li role="option">${esc(n)}</li>`).join("");
+}
+$("guess").addEventListener("input",suggest);
+$("guess").addEventListener("keydown",e=>{
+  const li=[...$("sugg").children];if(!li.length)return;
+  if(e.key=="ArrowDown"||e.key=="ArrowUp"){e.preventDefault();sel=(sel+(e.key=="ArrowDown"?1:-1)+li.length)%li.length;li.forEach((x,i)=>x.classList.toggle("on",i==sel))}
+  else if(e.key=="Enter"&&sel>=0){e.preventDefault();$("guess").value=li[sel].textContent;$("sugg").innerHTML=""}
+  else if(e.key=="Escape")$("sugg").innerHTML="";
+});
+$("sugg").addEventListener("pointerdown",e=>{const li=e.target.closest("li");if(li){e.preventDefault();$("guess").value=li.textContent;$("sugg").innerHTML="";$("guess").focus()}});
+$("guess").addEventListener("blur",()=>setTimeout(()=>$("sugg").innerHTML="",150));
+$("f").addEventListener("submit",e=>{e.preventDefault();const g=$("guess").value.trim();if(g)submit(g,false)});
+$("passBtn").onclick=()=>submit("",true);
+
+load("data/today.json").then(q=>{TODAY=q;begin(q)}).catch(()=>{
+  $("film").textContent="Today's films aren't ready";
+  $("meta").textContent="Try again in a few minutes.";$("roundlbl").textContent="";
+});
+}
+</script>
+</body>
+</html>
