@@ -15,6 +15,7 @@
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#fff7ef,#140607);--red:#b3122a;--deep:light-dark(#7a0b1d,#3a0610);--gold:#ffc83d;--ink:light-dark(#1d0b0e,#fbeee6);--mute:light-dark(#6e5257,#c9aeb2);--card:light-dark(#ffffff,#22090d);--line:light-dark(#ecd9d3,#3e1a20)}
 *{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
 h1,h2,.big{font-family:"Bebas Neue",Impact,sans-serif;font-weight:400;line-height:1.05;margin:0;letter-spacing:.5px}
 button{font:inherit;cursor:pointer;border:0;border-radius:12px;min-height:44px;padding:0 18px;font-weight:800}
@@ -40,11 +41,11 @@ main{max-width:760px;margin:-14px auto 40px;padding:0 16px}
 .film{font-size:clamp(36px,9vw,60px);color:var(--gold)}
 .meta{opacity:.85;margin:6px 0 18px}
 .row{display:flex;gap:8px;flex-wrap:wrap}
-.inwrap{position:relative;flex:1 1 220px}
 #guess{width:100%;font:16px Inter,sans-serif;padding:12px 14px;border-radius:12px;border:2px solid transparent;min-height:48px;background:#fff;color:#1d0b0e}
-.go{background:var(--gold);color:#3a0610}
+.btns{margin-top:12px}
+.go{background:var(--gold);color:#3a0610;flex:1}
 .pass{background:transparent;color:#fff;border:2px solid rgba(255,255,255,.45)}
-#sugg{position:absolute;left:0;right:0;top:100%;margin:4px 0 0;padding:4px;list-style:none;background:#fff;color:#1d0b0e;border-radius:12px;box-shadow:0 8px 24px rgba(0,0,0,.3);z-index:5}
+#sugg{margin:6px 0 0;padding:4px;list-style:none;background:#fff;color:#1d0b0e;border-radius:12px}
 #sugg:empty{display:none}
 #sugg li{padding:10px 12px;border-radius:8px;cursor:pointer}
 #sugg li:hover,#sugg li.on{background:#ffe9a8}
@@ -56,6 +57,7 @@ main{max-width:760px;margin:-14px auto 40px;padding:0 16px}
 .verdict.hit{background:var(--gold);color:#3a0610}
 .verdict.miss{background:var(--card);border:2px solid var(--line)}
 .verdict .big{font-size:40px}
+.ch{font-size:15px;margin:20px 0 0;color:var(--mute)}
 .cast{list-style:none;padding:0;margin:14px 0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,220px),1fr));gap:6px}
 .cast li{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px 12px;display:flex;justify-content:space-between;gap:8px}
 .cast li b{color:var(--red)}
@@ -86,12 +88,15 @@ footer img{height:14px;vertical-align:middle;margin-right:6px}
 <section class="ticket" id="play">
 <div class="big film" id="film">Loading today's films…</div>
 <div class="meta" id="meta"></div>
-<form id="f" class="row" autocomplete="off">
-<div class="inwrap"><input id="guess" placeholder="Type an actor's name" aria-label="Actor name" disabled><ul id="sugg" role="listbox"></ul></div>
-<button class="go" type="submit" disabled>Lock in</button>
+<form id="f" autocomplete="off">
+<input id="guess" placeholder="Type an actor's name" aria-label="Actor name" disabled>
+<ul id="sugg" role="listbox"></ul>
+<div class="row btns">
 <button class="pass" type="button" id="passBtn" disabled>Pass</button>
+<button class="go" type="submit" disabled>Lock in</button>
+</div>
 </form>
-<div class="tiers"><span>Top billing ≈ 10</span><span>Deep in the cast ≈ 100</span><span>Wrong or pass 0</span></div>
+<div class="tiers" id="tiers"><span>Top billing ≈ 10</span><span>Deep in the cast ≈ 100</span><span>Wrong or pass 0</span></div>
 </section>
 <section id="reveal" aria-live="polite"></section>
 </main>
@@ -145,6 +150,7 @@ function renderRound(){
   $("total").textContent=S.total;$("roundlbl").textContent=label()+"Round "+(S.r+1)+" of "+ROUNDS;
   $("play").hidden=false;$("guess").value="";$("sugg").innerHTML="";
   $("f").querySelectorAll("input,button").forEach(e=>e.disabled=S.answered);
+  $("f").hidden=$("tiers").hidden=S.answered;
   if(S.answered)renderReveal();else $("reveal").innerHTML="";
 }
 
@@ -154,6 +160,7 @@ function submit(guess,passed){
   const pts=hit?hit.p:0;S.total+=pts;
   S.log.push({t:f.t,g:passed?"Passed":guess,n:hit?hit.n:null,p:pts});
   S.answered=true;save();renderRound();
+  $("play").scrollIntoView({block:"start",behavior:"smooth"});
 }
 
 function renderReveal(){
@@ -162,7 +169,7 @@ function renderReveal(){
     :`<div class="verdict miss"><div><b>${L.g==="Passed"?"Passed":"“"+esc(L.g)+"” isn't in the cast list"}</b><br>No points this round.</div><div class="big">+0</div></div>`;
   const cast=[...f.cast].sort((a,b)=>b.p-a.p).map(a=>`<li class="${a.n===L.n?"you":""}"><span>${esc(a.n)}</span><b>${a.p}</b></li>`).join("");
   const last=S.r>=ROUNDS-1;
-  $("reveal").innerHTML=v+`<ul class="cast">${cast}</ul><div class="row"><button class="next" id="nextBtn">${last?"See final score":"Next film"}</button></div>`;
+  $("reveal").innerHTML=v+`<div class="row btns"><button class="next" id="nextBtn">${last?"See final score":"Next film"}</button></div><h3 class="ch">Full cast, deepest cuts first</h3><ul class="cast">${cast}</ul>`;
   $("nextBtn").onclick=()=>{if(last){S.done=true;save();renderEnd()}else{S.r++;S.answered=false;save();renderRound();$("guess").focus()}};
 }
 
@@ -204,7 +211,8 @@ $("guess").addEventListener("keydown",e=>{
   else if(e.key=="Enter"&&sel>=0){e.preventDefault();$("guess").value=li[sel].textContent;$("sugg").innerHTML=""}
   else if(e.key=="Escape")$("sugg").innerHTML="";
 });
-$("sugg").addEventListener("pointerdown",e=>{const li=e.target.closest("li");if(li){e.preventDefault();$("guess").value=li.textContent;$("sugg").innerHTML="";$("guess").focus()}});
+$("sugg").addEventListener("pointerdown",e=>e.preventDefault());
+$("sugg").addEventListener("click",e=>{const li=e.target.closest("li");if(li){$("guess").value=li.textContent;$("sugg").innerHTML="";$("guess").focus()}});
 $("guess").addEventListener("blur",()=>setTimeout(()=>$("sugg").innerHTML="",150));
 $("f").addEventListener("submit",e=>{e.preventDefault();const g=$("guess").value.trim();if(g)submit(g,false)});
 $("passBtn").onclick=()=>submit("",true);
