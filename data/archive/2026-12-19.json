@@ -1,0 +1,1205 @@
+{
+ "date": "2026-12-19",
+ "n": 1,
+ "films": [
+  {
+   "id": 752,
+   "t": "V for Vendetta",
+   "y": "2006",
+   "d": "James McTeigue",
+   "cast": [
+    {
+     "n": "Natalie Portman",
+     "p": 10
+    },
+    {
+     "n": "Hugo Weaving",
+     "p": 10
+    },
+    {
+     "n": "Stephen Rea",
+     "p": 20
+    },
+    {
+     "n": "Stephen Fry",
+     "p": 20
+    },
+    {
+     "n": "John Hurt",
+     "p": 20
+    },
+    {
+     "n": "Tim Pigott-Smith",
+     "p": 30
+    },
+    {
+     "n": "Rupert Graves",
+     "p": 25
+    },
+    {
+     "n": "Roger Allam",
+     "p": 30
+    },
+    {
+     "n": "Ben Miles",
+     "p": 25
+    },
+    {
+     "n": "Sinéad Cusack",
+     "p": 30
+    },
+    {
+     "n": "Natasha Wightman",
+     "p": 40
+    },
+    {
+     "n": "John Standing",
+     "p": 35
+    },
+    {
+     "n": "Eddie Marsan",
+     "p": 30
+    },
+    {
+     "n": "Clive Ashborn",
+     "p": 40
+    },
+    {
+     "n": "Emma Field-Rayner",
+     "p": 55
+    },
+    {
+     "n": "Ian Burfield",
+     "p": 40
+    },
+    {
+     "n": "Mark Phoenix",
+     "p": 55
+    },
+    {
+     "n": "Alister Mazzotti",
+     "p": 55
+    },
+    {
+     "n": "Billie Cook",
+     "p": 60
+    },
+    {
+     "n": "Guy Henry",
+     "p": 50
+    },
+    {
+     "n": "Cosima Shaw",
+     "p": 55
+    },
+    {
+     "n": "Megan Gay",
+     "p": 55
+    },
+    {
+     "n": "Roderic Culver",
+     "p": 65
+    },
+    {
+     "n": "Tara Hacking",
+     "p": 70
+    },
+    {
+     "n": "Andy Rashleigh",
+     "p": 65
+    },
+    {
+     "n": "Chad Stahelski",
+     "p": 55
+    },
+    {
+     "n": "Antje Rau",
+     "p": 65
+    },
+    {
+     "n": "Amelda Brown",
+     "p": 70
+    },
+    {
+     "n": "Richard Campbell",
+     "p": 75
+    },
+    {
+     "n": "Patricia Gannon",
+     "p": 80
+    },
+    {
+     "n": "Mark Longhurst",
+     "p": 80
+    },
+    {
+     "n": "Simon Holmes",
+     "p": 85
+    },
+    {
+     "n": "Charles Cork",
+     "p": 80
+    },
+    {
+     "n": "John Ringham",
+     "p": 75
+    },
+    {
+     "n": "Oliver Bradshaw",
+     "p": 85
+    },
+    {
+     "n": "Jack Schouten",
+     "p": 90
+    },
+    {
+     "n": "Caoimhe Murdock",
+     "p": 95
+    },
+    {
+     "n": "Juliet Howland",
+     "p": 85
+    },
+    {
+     "n": "Brin Rosser",
+     "p": 95
+    },
+    {
+     "n": "Raife Patrick Burchell",
+     "p": 95
+    }
+   ]
+  },
+  {
+   "id": 137113,
+   "t": "Edge of Tomorrow",
+   "y": "2014",
+   "d": "Doug Liman",
+   "cast": [
+    {
+     "n": "Tom Cruise",
+     "p": 10
+    },
+    {
+     "n": "Emily Blunt",
+     "p": 15
+    },
+    {
+     "n": "Brendan Gleeson",
+     "p": 15
+    },
+    {
+     "n": "Bill Paxton",
+     "p": 20
+    },
+    {
+     "n": "Jonas Armstrong",
+     "p": 25
+    },
+    {
+     "n": "Tony Way",
+     "p": 25
+    },
+    {
+     "n": "Kick Gurry",
+     "p": 35
+    },
+    {
+     "n": "Franz Drameh",
+     "p": 35
+    },
+    {
+     "n": "Dragomir Mrsic",
+     "p": 35
+    },
+    {
+     "n": "Charlotte Riley",
+     "p": 30
+    },
+    {
+     "n": "Masayoshi Haneda",
+     "p": 40
+    },
+    {
+     "n": "Terence Maynard",
+     "p": 40
+    },
+    {
+     "n": "Noah Taylor",
+     "p": 35
+    },
+    {
+     "n": "Lara Pulver",
+     "p": 35
+    },
+    {
+     "n": "Madeleine Mantock",
+     "p": 50
+    },
+    {
+     "n": "Assly Zandry",
+     "p": 65
+    },
+    {
+     "n": "Sebastian Blunt",
+     "p": 55
+    },
+    {
+     "n": "Beth Goddard",
+     "p": 50
+    },
+    {
+     "n": "Ronan Summers",
+     "p": 60
+    },
+    {
+     "n": "Aaron Romano",
+     "p": 70
+    },
+    {
+     "n": "Usman Akram",
+     "p": 70
+    },
+    {
+     "n": "Bentley Kalu",
+     "p": 55
+    },
+    {
+     "n": "Mairead McKinley",
+     "p": 70
+    },
+    {
+     "n": "Andrew Neil",
+     "p": 70
+    },
+    {
+     "n": "Martin Hyder",
+     "p": 75
+    },
+    {
+     "n": "Tommy Campbell",
+     "p": 75
+    },
+    {
+     "n": "John Dutton",
+     "p": 85
+    },
+    {
+     "n": "Harry Landis",
+     "p": 75
+    },
+    {
+     "n": "Rachel Handshaw",
+     "p": 80
+    },
+    {
+     "n": "Martin McDougall",
+     "p": 75
+    },
+    {
+     "n": "Anna Botting",
+     "p": 90
+    },
+    {
+     "n": "Jane Hill",
+     "p": 90
+    },
+    {
+     "n": "Erin Burnett",
+     "p": 90
+    },
+    {
+     "n": "Danny Kushmaro",
+     "p": 95
+    },
+    {
+     "n": "David Kaye",
+     "p": 80
+    }
+   ]
+  },
+  {
+   "id": 181808,
+   "t": "Star Wars: The Last Jedi",
+   "y": "2017",
+   "d": "Rian Johnson",
+   "cast": [
+    {
+     "n": "Mark Hamill",
+     "p": 10
+    },
+    {
+     "n": "Carrie Fisher",
+     "p": 20
+    },
+    {
+     "n": "Adam Driver",
+     "p": 15
+    },
+    {
+     "n": "Daisy Ridley",
+     "p": 20
+    },
+    {
+     "n": "John Boyega",
+     "p": 25
+    },
+    {
+     "n": "Oscar Isaac",
+     "p": 20
+    },
+    {
+     "n": "Andy Serkis",
+     "p": 20
+    },
+    {
+     "n": "Lupita Nyong'o",
+     "p": 25
+    },
+    {
+     "n": "Domhnall Gleeson",
+     "p": 25
+    },
+    {
+     "n": "Anthony Daniels",
+     "p": 40
+    },
+    {
+     "n": "Gwendoline Christie",
+     "p": 30
+    },
+    {
+     "n": "Kelly Marie Tran",
+     "p": 45
+    },
+    {
+     "n": "Laura Dern",
+     "p": 35
+    },
+    {
+     "n": "Benicio del Toro",
+     "p": 35
+    },
+    {
+     "n": "Frank Oz",
+     "p": 40
+    },
+    {
+     "n": "Billie Lourd",
+     "p": 45
+    },
+    {
+     "n": "Joonas Suotamo",
+     "p": 55
+    },
+    {
+     "n": "Amanda Lawrence",
+     "p": 55
+    },
+    {
+     "n": "Jimmy Vee",
+     "p": 65
+    },
+    {
+     "n": "Brian Herring",
+     "p": 70
+    },
+    {
+     "n": "Dave Chapman",
+     "p": 65
+    },
+    {
+     "n": "Justin Theroux",
+     "p": 50
+    },
+    {
+     "n": "Tim Rose",
+     "p": 70
+    },
+    {
+     "n": "Tom Kane",
+     "p": 60
+    },
+    {
+     "n": "Adrian Edmondson",
+     "p": 65
+    },
+    {
+     "n": "Mark Lewis Jones",
+     "p": 60
+    },
+    {
+     "n": "Hermione Corfield",
+     "p": 65
+    },
+    {
+     "n": "Veronica Ngô",
+     "p": 70
+    },
+    {
+     "n": "Noah Segan",
+     "p": 65
+    },
+    {
+     "n": "Jamie Christopher",
+     "p": 80
+    },
+    {
+     "n": "Paul Kasey",
+     "p": 75
+    },
+    {
+     "n": "Michaela Coel",
+     "p": 75
+    },
+    {
+     "n": "Jonathan Harden",
+     "p": 80
+    },
+    {
+     "n": "Danny Euston",
+     "p": 90
+    },
+    {
+     "n": "Priyanga Burford",
+     "p": 90
+    },
+    {
+     "n": "Navin Chowdhry",
+     "p": 85
+    },
+    {
+     "n": "Andrew Jack",
+     "p": 90
+    },
+    {
+     "n": "Crystal Clarke",
+     "p": 90
+    },
+    {
+     "n": "Aki Omoshaybi",
+     "p": 95
+    },
+    {
+     "n": "Togo Igawa",
+     "p": 80
+    }
+   ]
+  },
+  {
+   "id": 335984,
+   "t": "Blade Runner 2049",
+   "y": "2017",
+   "d": "Denis Villeneuve",
+   "cast": [
+    {
+     "n": "Ryan Gosling",
+     "p": 10
+    },
+    {
+     "n": "Harrison Ford",
+     "p": 15
+    },
+    {
+     "n": "Ana de Armas",
+     "p": 15
+    },
+    {
+     "n": "Dave Bautista",
+     "p": 15
+    },
+    {
+     "n": "Robin Wright",
+     "p": 20
+    },
+    {
+     "n": "Sylvia Hoeks",
+     "p": 25
+    },
+    {
+     "n": "Mackenzie Davis",
+     "p": 25
+    },
+    {
+     "n": "Jared Leto",
+     "p": 25
+    },
+    {
+     "n": "Carla Juri",
+     "p": 35
+    },
+    {
+     "n": "Hiam Abbass",
+     "p": 35
+    },
+    {
+     "n": "Lennie James",
+     "p": 35
+    },
+    {
+     "n": "David Dastmalchian",
+     "p": 35
+    },
+    {
+     "n": "Sean Young",
+     "p": 35
+    },
+    {
+     "n": "Edward James Olmos",
+     "p": 40
+    },
+    {
+     "n": "Barkhad Abdi",
+     "p": 45
+    },
+    {
+     "n": "Wood Harris",
+     "p": 45
+    },
+    {
+     "n": "Tómas Lemarquis",
+     "p": 50
+    },
+    {
+     "n": "Sallie Harmsen",
+     "p": 50
+    },
+    {
+     "n": "Loren Peta",
+     "p": 60
+    },
+    {
+     "n": "Mark Arnold",
+     "p": 55
+    },
+    {
+     "n": "Krista Kosonen",
+     "p": 55
+    },
+    {
+     "n": "Elarica Johnson",
+     "p": 55
+    },
+    {
+     "n": "David Benson",
+     "p": 65
+    },
+    {
+     "n": "Kingston Taylor",
+     "p": 70
+    },
+    {
+     "n": "Ben Thompson",
+     "p": 75
+    },
+    {
+     "n": "Ellie Wright",
+     "p": 75
+    },
+    {
+     "n": "Suzie Kennedy",
+     "p": 70
+    },
+    {
+     "n": "Stephen Triffitt",
+     "p": 80
+    },
+    {
+     "n": "Vilma Szécsi",
+     "p": 75
+    },
+    {
+     "n": "Kincsö Sánta",
+     "p": 85
+    },
+    {
+     "n": "André Lukács Molnár",
+     "p": 75
+    },
+    {
+     "n": "István Göz",
+     "p": 80
+    },
+    {
+     "n": "Pál Nyári",
+     "p": 85
+    },
+    {
+     "n": "Joshua Tersoo Allagh",
+     "p": 95
+    },
+    {
+     "n": "Zoltán Béres",
+     "p": 95
+    },
+    {
+     "n": "Konstantin Pál",
+     "p": 95
+    },
+    {
+     "n": "Ferenc Györgyi",
+     "p": 95
+    },
+    {
+     "n": "Samuel Brown",
+     "p": 90
+    }
+   ]
+  },
+  {
+   "id": 82690,
+   "t": "Wreck-It Ralph",
+   "y": "2012",
+   "d": "Rich Moore",
+   "cast": [
+    {
+     "n": "John C. Reilly",
+     "p": 15
+    },
+    {
+     "n": "Sarah Silverman",
+     "p": 15
+    },
+    {
+     "n": "Jack McBrayer",
+     "p": 20
+    },
+    {
+     "n": "Jane Lynch",
+     "p": 20
+    },
+    {
+     "n": "Alan Tudyk",
+     "p": 20
+    },
+    {
+     "n": "Rich Moore",
+     "p": 35
+    },
+    {
+     "n": "Raymond S. Persi",
+     "p": 40
+    },
+    {
+     "n": "Mindy Kaling",
+     "p": 30
+    },
+    {
+     "n": "Jamie Elman",
+     "p": 45
+    },
+    {
+     "n": "Adam Carolla",
+     "p": 40
+    },
+    {
+     "n": "Horatio Sanz",
+     "p": 45
+    },
+    {
+     "n": "Katie Lowes",
+     "p": 30
+    },
+    {
+     "n": "Kevin Deters",
+     "p": 50
+    },
+    {
+     "n": "Ed O'Neill",
+     "p": 30
+    },
+    {
+     "n": "Phil Johnston",
+     "p": 50
+    },
+    {
+     "n": "Roger Craig Smith",
+     "p": 40
+    },
+    {
+     "n": "Dennis Haysbert",
+     "p": 35
+    },
+    {
+     "n": "Edie McClurg",
+     "p": 50
+    },
+    {
+     "n": "Jess Harnell",
+     "p": 55
+    },
+    {
+     "n": "Joe Lo Truglio",
+     "p": 50
+    },
+    {
+     "n": "Rachael Harris",
+     "p": 45
+    },
+    {
+     "n": "Skylar Astin",
+     "p": 55
+    },
+    {
+     "n": "Maurice LaMarche",
+     "p": 55
+    },
+    {
+     "n": "Stefanie Scott",
+     "p": 55
+    },
+    {
+     "n": "John DiMaggio",
+     "p": 50
+    },
+    {
+     "n": "Josie Trinidad",
+     "p": 60
+    },
+    {
+     "n": "Cymbre Walk",
+     "p": 80
+    },
+    {
+     "n": "Tucker Gilmore",
+     "p": 75
+    },
+    {
+     "n": "Brandon Scott",
+     "p": 70
+    },
+    {
+     "n": "Gerald C. Rivers",
+     "p": 85
+    },
+    {
+     "n": "Martin Jarvis",
+     "p": 70
+    },
+    {
+     "n": "Brian Kesinger",
+     "p": 85
+    },
+    {
+     "n": "Reuben Langdon",
+     "p": 85
+    },
+    {
+     "n": "Kyle Hebert",
+     "p": 90
+    },
+    {
+     "n": "Jamie Sparer Roberts",
+     "p": 90
+    },
+    {
+     "n": "Ava Acres",
+     "p": 80
+    },
+    {
+     "n": "Isabella Acres",
+     "p": 90
+    },
+    {
+     "n": "Bob Bergen",
+     "p": 80
+    },
+    {
+     "n": "David Boat",
+     "p": 90
+    },
+    {
+     "n": "Reed Buck",
+     "p": 100
+    }
+   ]
+  }
+ ],
+ "pool": [
+  "Aaron Romano",
+  "Adam Carolla",
+  "Adam Driver",
+  "Adrian Edmondson",
+  "Agnez Mo",
+  "Aki Omoshaybi",
+  "Akio Otsuka",
+  "Al St. John",
+  "Alan Ritchson",
+  "Alan Tudyk",
+  "Albert Brooks",
+  "Alexandra Daddario",
+  "Alister Mazzotti",
+  "Amanda Lawrence",
+  "Amanda Seyfried",
+  "Amelda Brown",
+  "Ana de Armas",
+  "André Lukács Molnár",
+  "Andrew Jack",
+  "Andrew Neil",
+  "Andy Lau Tak-wah",
+  "Andy Rashleigh",
+  "Andy Serkis",
+  "Angelina Jolie",
+  "Aniesh",
+  "Anna Botting",
+  "Annabella Sciorra",
+  "Anne Hathaway",
+  "Anthony Daniels",
+  "Antje Rau",
+  "Anya Taylor-Joy",
+  "Artit Tangwiboonpanit",
+  "Assly Zandry",
+  "Ava Acres",
+  "Avery Konrad",
+  "Aybüke Pusat",
+  "Barkhad Abdi",
+  "Basil Rathbone",
+  "Ben Miles",
+  "Ben Thompson",
+  "Benedict Cumberbatch",
+  "Benicio del Toro",
+  "Bentley Kalu",
+  "Bess Flowers",
+  "Beth Goddard",
+  "Beulah Bondi",
+  "Bill Paxton",
+  "Billie Cook",
+  "Billie Lourd",
+  "Blanca Suárez",
+  "Bob Bergen",
+  "Brad Pitt",
+  "Brandon Scott",
+  "Brendan Gleeson",
+  "Brian Herring",
+  "Brian Kesinger",
+  "Bridget Fonda",
+  "Brin Rosser",
+  "Bruce Willis",
+  "Buster Crabbe",
+  "Çağatay Ulusoy",
+  "Caleb Landry Jones",
+  "Cameron Diaz",
+  "Caoimhe Murdock",
+  "Carl Switzer",
+  "Carla Juri",
+  "Carrie Fisher",
+  "Catalina Sandino Moreno",
+  "Catherine O'Hara",
+  "Chad Stahelski",
+  "Channing Tatum",
+  "Charles Cork",
+  "Charlotte Riley",
+  "Chloe Van Landschoot",
+  "Chris Evans",
+  "Chris Hemsworth",
+  "Chris Pratt",
+  "Clara Blandick",
+  "Clive Ashborn",
+  "Clive Owen",
+  "Cosima Shaw",
+  "Crystal Clarke",
+  "Cymbre Walk",
+  "Daisy Ridley",
+  "Danny Euston",
+  "Danny Kushmaro",
+  "Dave Bautista",
+  "Dave Chapman",
+  "David Benson",
+  "David Boat",
+  "David Dastmalchian",
+  "David Kaye",
+  "Dennis Haysbert",
+  "Domhnall Gleeson",
+  "Dragomir Mrsic",
+  "E. G. Daily",
+  "Ed O'Neill",
+  "Eddie Marsan",
+  "Edie McClurg",
+  "Edward James Olmos",
+  "Elarica Johnson",
+  "Elizabeth Olsen",
+  "Ellie Wright",
+  "Emily Blunt",
+  "Emma Field-Rayner",
+  "Emma Myers",
+  "Emma Stone",
+  "Emma Watson",
+  "Erin Burnett",
+  "Ferenc Györgyi",
+  "Fern Emmett",
+  "Florence Pugh",
+  "Flula Borg",
+  "Frank Albertson",
+  "Frank Oz",
+  "Frank Rice",
+  "Franz Drameh",
+  "Fred MacMurray",
+  "Fred Stone",
+  "Fuzzy Knight",
+  "Genesis Rodriguez",
+  "George 'Gabby' Hayes",
+  "Gerald C. Rivers",
+  "Giovanna Cremonezi",
+  "Glenn Shadix",
+  "Gretchen Mol",
+  "Guy Henry",
+  "Gwendoline Christie",
+  "Hailee Steinfeld",
+  "Hank Bell",
+  "Hannah Cheramy",
+  "Harrison Ford",
+  "Harry Landis",
+  "Hayley Atwell",
+  "Henry Brandon",
+  "Henry Cavill",
+  "Henry Fonda",
+  "Hermione Corfield",
+  "Hiam Abbass",
+  "Hika Tsukishiro",
+  "Horatio Sanz",
+  "Hugh Jackman",
+  "Hugo Weaving",
+  "Ian Burfield",
+  "Ian McKellen",
+  "Inde Navarrette",
+  "Irving Bacon",
+  "Isabel May",
+  "Isabella Acres",
+  "István Göz",
+  "J.K. Simmons",
+  "Jack Black",
+  "Jack McBrayer",
+  "Jack Schouten",
+  "Jackie Chan",
+  "Jake Gyllenhaal",
+  "James Burke",
+  "James Marsden",
+  "Jamie Christopher",
+  "Jamie Demetriou",
+  "Jamie Elman",
+  "Jamie Sparer Roberts",
+  "Jane Hill",
+  "Jane Horrocks",
+  "Jane Lynch",
+  "Jared Leto",
+  "Jason Momoa",
+  "Jason Statham",
+  "Javier Bardem",
+  "Jean Heather",
+  "Jeanne Gail",
+  "Jenna Ortega",
+  "Jennifer Connelly",
+  "Jennifer Lawrence",
+  "Jennifer Saunders",
+  "Jensen Ackles",
+  "Jess Barker",
+  "Jess Harnell",
+  "Jessica Belkin",
+  "Jill Wagner",
+  "Jim Broadbent",
+  "Jim Carrey",
+  "Jimmy Vee",
+  "Joe Lo Truglio",
+  "Joe Pesci",
+  "John Beck",
+  "John Boyega",
+  "John C. Reilly",
+  "John DiMaggio",
+  "John Dutton",
+  "John Hurt",
+  "John Malkovich",
+  "John Ringham",
+  "John Standing",
+  "Johnny Depp",
+  "Johnny Flynn",
+  "Jonas Armstrong",
+  "Jonathan Harden",
+  "Joonas Suotamo",
+  "Joseph Zada",
+  "Josh Brolin",
+  "Josh Hutcherson",
+  "Joshua Tersoo Allagh",
+  "Josie Trinidad",
+  "Julia Doyle",
+  "Juliet Howland",
+  "Justin Theroux",
+  "Karen Gillan",
+  "Kathleen Robertson",
+  "Kathryn Hunter",
+  "Katie Lowes",
+  "Keanu Reeves",
+  "Kelly Marie Tran",
+  "Kevin Deters",
+  "Kick Gurry",
+  "Kim Sun-young",
+  "Kincsö Sánta",
+  "Kingston Taylor",
+  "Kirsten Dunst",
+  "Konstantin Pál",
+  "Krista Kosonen",
+  "Kyle Hebert",
+  "Lara Pulver",
+  "Larry Simms",
+  "Laura Dern",
+  "Laysla De Oliveira",
+  "Lee Majors",
+  "Lennie James",
+  "Leonardo DiCaprio",
+  "Lesley Nicol",
+  "Lex Barker",
+  "Liam Neeson",
+  "Loren Peta",
+  "Lupita Nyong'o",
+  "Lyubov Aksyonova",
+  "Mackenzie Davis",
+  "Madeleine Mantock",
+  "Mairead McKinley",
+  "Malin Akerman",
+  "Manni L. Perez",
+  "Margot Robbie",
+  "Marjorie Main",
+  "Marjorie Reynolds",
+  "Mark Arnold",
+  "Mark Hamill",
+  "Mark Lewis Jones",
+  "Mark Longhurst",
+  "Mark Phoenix",
+  "Mark Ruffalo",
+  "Martin Freeman",
+  "Martin Hyder",
+  "Martin Jarvis",
+  "Martin McDougall",
+  "Mary Treen",
+  "Masayoshi Haneda",
+  "Matt Damon",
+  "Matthew Beard",
+  "Maurice LaMarche",
+  "Mckenna Grace",
+  "Megan Fox",
+  "Megan Gay",
+  "Michael Caine",
+  "Michaela Coel",
+  "Milla Jovovich",
+  "Millie Bobby Brown",
+  "Mindy Kaling",
+  "Morena Baccarin",
+  "Morgan Freeman",
+  "Natalie Portman",
+  "Natasha Wightman",
+  "Navin Chowdhry",
+  "Nicola Coughlan",
+  "Nicolas Cage",
+  "Nicole Kidman",
+  "Nigel Bruce",
+  "Noah Segan",
+  "Noah Taylor",
+  "Norman Willis",
+  "Olga Kurylenko",
+  "Oliver Bradshaw",
+  "Oscar Isaac",
+  "Owen Wilson",
+  "Paige Tamada",
+  "Pál Nyári",
+  "Patricia Gannon",
+  "Patrick Stewart",
+  "Paul Kasey",
+  "Paul Rudd",
+  "Pedro Pascal",
+  "Peter Billingsley",
+  "Phil Johnston",
+  "Priyanga Burford",
+  "Rachael Harris",
+  "Rachel Handshaw",
+  "Raife Patrick Burchell",
+  "Raymond S. Persi",
+  "Rebecca Ferguson",
+  "Reed Buck",
+  "Reuben Langdon",
+  "Revathy Sharma",
+  "Rhenzy Feliz",
+  "Rich Moore",
+  "Richard Campbell",
+  "Robert Barrat",
+  "Robert Davi",
+  "Robert De Niro",
+  "Robert Downey Jr.",
+  "Robert Pattinson",
+  "Robin Tunney",
+  "Robin Wright",
+  "Roderic Culver",
+  "Roger Allam",
+  "Roger Craig Smith",
+  "Ronan Summers",
+  "Rosamund Pike",
+  "Rupert Graves",
+  "Ryan Gosling",
+  "Ryan Reynolds",
+  "Sadie Sink",
+  "Sallie Harmsen",
+  "Sam Jaeger",
+  "Sam Saletta",
+  "Samuel Brown",
+  "Samuel S. Hinds",
+  "Sandra Bullock",
+  "Sarah Silverman",
+  "Scarlet Rose Stallone",
+  "Scarlett Johansson",
+  "Sean Teale",
+  "Sean Young",
+  "Sebastian Blunt",
+  "Sebastian Stan",
+  "Simon Baker",
+  "Simon Holmes",
+  "Simone Ashley",
+  "Sinéad Cusack",
+  "Skylar Astin",
+  "Sofia Boutella",
+  "Stan Laurel",
+  "Stefanie Scott",
+  "Stephen Fry",
+  "Stephen Rea",
+  "Stephen Triffitt",
+  "Steve Buscemi",
+  "Sung Yeon",
+  "Susan Hayward",
+  "Suzie Kennedy",
+  "Sydney Sweeney",
+  "Sylvester Stallone",
+  "Sylvia Hoeks",
+  "Sylvia Sidney",
+  "Tara Hacking",
+  "Terence Maynard",
+  "Theo James",
+  "Tim Barker",
+  "Tim Pigott-Smith",
+  "Tim Rose",
+  "Timothée Chalamet",
+  "Tobey Maguire",
+  "Togo Igawa",
+  "Tom Cruise",
+  "Tom Hanks",
+  "Tom Hardy",
+  "Tom Holland",
+  "Tom Kane",
+  "Tómas Lemarquis",
+  "Tommy Campbell",
+  "Tony Way",
+  "Travis Fimmel",
+  "Travis Tedford",
+  "Tucker Gilmore",
+  "Usman Akram",
+  "Vanessa Kirby",
+  "Veronica Ngô",
+  "Vilma Szécsi",
+  "Vin Diesel",
+  "Vina Asiki",
+  "Willem Dafoe",
+  "Winona Ryder",
+  "Wood Harris",
+  "Yvonne Strahovski",
+  "Zendaya",
+  "Zhao Lusi",
+  "Zoe Saldaña",
+  "Zoltán Béres"
+ ]
+}
